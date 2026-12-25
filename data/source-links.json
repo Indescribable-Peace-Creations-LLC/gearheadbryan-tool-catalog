@@ -1,0 +1,79 @@
+{
+  "creator": {
+    "name": "Gearheadbryan",
+    "handle": "Gearheadbryan",
+    "bio": "My goal is to teach you to work on cars and have a fun time doing it.",
+    "email": "gearheadbryanofficial@gmail.com",
+    "source_linktree": "https://linktr.ee/Gearheadbryan"
+  },
+  "featured_links": [
+    {
+      "title": "Gearheadbryan Merch Store",
+      "subtitle": "Shirts, hoodies, and shop gear",
+      "url": "https://gearheadbryan.myspreadshop.com"
+    },
+    {
+      "title": "Support the Channel on Ko-fi",
+      "subtitle": "Buy me a wire brush",
+      "url": "https://ko-fi.com/gearheadbryan"
+    },
+    {
+      "title": "Join Jobber for Mobile Mechanics",
+      "subtitle": "Partner link for running a mobile shop",
+      "url": "https://go.shopyourlikes.com/pi/9daad0a91dc1c4a94de0c3e5028beb959343eb65?afId=727808&afCampaignId=556408257&afCreativeId=2993&afPlacementId=244010b5-5425-4c50-9fb5-57b93a637c1e"
+    }
+  ],
+  "socials": [
+    { "platform": "YouTube", "url": "https://youtube.com/@gearhead_bryan?si=yr6_vIhtYfBF_695" },
+    { "platform": "Instagram", "url": "https://www.instagram.com/gearheadbryan?igsh=MXZnaTRpaGdlOXlxeg%3D%3D&utm_source=qr" },
+    { "platform": "Threads", "url": "https://www.threads.net/@gearheadbryan" },
+    { "platform": "Facebook", "url": "https://www.facebook.com/share/15qAR2mP4a/?mibextid=wwXIfr" },
+    { "platform": "X", "url": "https://x.com/gearhead_bryan?s=21" }
+  ],
+  "links": [
+    { "title": "Milwaukee M12 FUEL Stubby 1/2\" Impact Wrench", "url": "https://link.amazon/B08xlnM60", "category": "Extractors & Impact", "isAffiliate": true },
+    { "title": "Skil PWRCORE GO 4V Dual Drive Ratchet Wrench", "url": "https://link.amazon/B0c6Y7Yje", "category": "Ratchets & Wrenches", "isAffiliate": true },
+    { "title": "Capri Tools 1/4\" 90-Tooth Locking Flex-Head Ratchet", "url": "https://link.amazon/B0hMQygAf", "category": "Ratchets & Wrenches", "isAffiliate": true },
+    { "title": "Titan Tools 1/4\" Swivel Head Micro Bit Driver", "url": "https://link.amazon/B0f21nZ7u", "category": "Ratchets & Wrenches", "isAffiliate": true },
+    { "title": "Olsa Tools 7pc 45-Degree Offset Box End Wrench Set", "url": "https://link.amazon/B0iT9c8yN", "category": "Ratchets & Wrenches", "isAffiliate": true },
+    { "title": "GEARWRENCH 30pc Bolt Biter Wrench Insert Set", "url": "https://link.amazon/B08J6y1nR", "category": "Extractors & Impact", "isAffiliate": true },
+    { "title": "GEARWRENCH 5pc Metric Bolt Biter Insert Set", "url": "https://link.amazon/B093ImSQw", "category": "Extractors & Impact", "isAffiliate": true },
+    { "title": "GEARWRENCH 8pc Bolt Biter Impact Extraction Sockets", "url": "https://link.amazon/B03bn9ltk", "category": "Extractors & Impact", "isAffiliate": true },
+    { "title": "GEARWRENCH 97pc Master Bolt Biter Extraction Set", "url": "https://www.homedepot.com/pep/GEARWRENCH-Bolt-Biter-1-4-in-3-8-in-and-1-2-in-Drive-SAE-Metric-Extraction-Socket-Set-with-EVA-Foam-Storage-Tray-97-Piece-GWMSBBS02/326895752?selectedSellerId=0&clickid=ymF0nfU5gxycRZN1t53VL3UUUkuQmfSANzJAS00&irgwc=1&afsrc=1&cm_mmc=afl-ir-78091-456723-", "category": "Extractors & Impact", "isAffiliate": true },
+    { "title": "VIM Tools DD3 3/8\" Mini Nano Ratchet", "url": "https://amzn.to/4yylKqV", "category": "Ratchets & Wrenches", "isAffiliate": true },
+    { "title": "VIM Tools HBR1046A Double-Sided Dual Drive Ratchet", "url": "https://vimtools.com/product/hbr1046a", "category": "Ratchets & Wrenches", "isAffiliate": false },
+    { "title": "VIM Tools 3/8\" 14\" Heavy Duty 90T Flex-Head Ratchet", "url": "https://amzn.to/4zg73cR", "category": "Ratchets & Wrenches", "isAffiliate": true },
+    { "title": "VESSEL e-ASSIST 3-Speed Electric Screwdriver", "url": "https://amzn.to/47PiziB", "category": "Ratchets & Wrenches", "isAffiliate": true },
+    { "title": "VESSEL 400ER3 Cordless Electric Slim Ratchet", "url": "https://amzn.to/4cHcqrD", "category": "Ratchets & Wrenches", "isAffiliate": true },
+    { "title": "Seesii 3/8\" Extended Cordless Electric Ratchet", "url": "https://amzn.to/4clDr3K", "category": "Ratchets & Wrenches", "isAffiliate": true },
+    { "title": "WORKPRO 3/8\" 18\" Extra-Long Flex-Head Ratchet", "url": "https://amzn.to/4wt5DsE", "category": "Ratchets & Wrenches", "isAffiliate": true },
+    { "title": "SUZUME 6pc Extra-Long Flex-Head Ratcheting Wrenches", "url": "https://amzn.to/4cbzQ8l", "category": "Ratchets & Wrenches", "isAffiliate": true },
+    { "title": "JEUCLEL Offset Extension Wrench for Impact & Drill", "url": "https://amzn.to/4k0X1Ha", "category": "Ratchets & Wrenches", "isAffiliate": true },
+    { "title": "GEARWRENCH Metric Ratcheting Crowfoot Wrench Set", "url": "https://amzn.to/4oJ3J52", "category": "Ratchets & Wrenches", "isAffiliate": true },
+    { "title": "SUZUME 3/8\" Digital Torque Wrench", "url": "https://amzn.to/3PGa2ZP", "category": "Ratchets & Wrenches", "isAffiliate": true },
+    { "title": "Capri Tools 1/2\" Extended Non-Marring Lug Nut Sockets", "url": "https://amzn.to/4bBczMV", "category": "Extractors & Impact", "isAffiliate": true },
+    { "title": "CROM 3pc Stubby Impact Socket Adapter Plugs", "url": "https://r.amzlink.to/?btn_url=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0GLFYN9P7%2Fref%3Dasc_df_B0GLFYN9P71797865200000%3Ftag%3D15941-Gearheadbryan-20%26linkCode%3Ddf0&btn_ref=org-433bb393e1b8b503", "category": "Extractors & Impact", "isAffiliate": true },
+    { "title": "Olsa Tools Flex-Head Air Impact Wrench", "url": "https://olsatools.com/products/flex-head-air-impact-wrench?variant=44432096886835", "category": "Extractors & Impact", "isAffiliate": false },
+    { "title": "VIM Tools 3pc Pinless Impact Dual Swivel Adapters", "url": "https://amzn.to/4fqOBGp", "category": "Extractors & Impact", "isAffiliate": true },
+    { "title": "GripEdge 10–19mm Extractor Socket Set", "url": "https://amzn.to/3UvXy65", "category": "Extractors & Impact", "isAffiliate": true },
+    { "title": "Astro Tools 6–24mm Stubby Nano Sockets", "url": "https://amzn.to/3JiQMOD", "category": "Extractors & Impact", "isAffiliate": true },
+    { "title": "GEARWRENCH GWSMART07 Bi-Directional Scanner Tablet", "url": "https://amzn.to/4zLNMjF", "category": "Scanners & Specialty", "isAffiliate": true },
+    { "title": "Autel MaxiCOM MK808S Diagnostic Scanner", "url": "https://amzn.to/3GTRcKs", "category": "Scanners & Specialty", "isAffiliate": true },
+    { "title": "TOPDON AD600S Scan Tool", "url": "https://amzn.to/451UYJZ", "category": "Scanners & Specialty", "isAffiliate": true },
+    { "title": "KINGBOLEN Ediag Elite OBD2 Scanner", "url": "https://amzn.to/3UjrVfM", "category": "Scanners & Specialty", "isAffiliate": true },
+    { "title": "Olsa Tools 2pc Metric & SAE Bolt Size Finder Kit", "url": "https://amzn.to/4zhpM77", "category": "Scanners & Specialty", "isAffiliate": true },
+    { "title": "$10 Pocket Bolt Size Finder Gauge", "url": "https://amzn.to/3VnY4Xz", "category": "Scanners & Specialty", "isAffiliate": true },
+    { "title": "Suspension Strut Hub Knuckle Spreader Tool", "url": "https://amzn.to/4cTMnhk", "category": "Scanners & Specialty", "isAffiliate": true },
+    { "title": "Magnetic Oil Drain Plug Remover Tool", "url": "https://amzn.to/4h6tBWp", "category": "Scanners & Specialty", "isAffiliate": true },
+    { "title": "Knipex 8\" TwinGrip Pliers", "url": "https://amzn.to/4dISGp3", "category": "Scanners & Specialty", "isAffiliate": true },
+    { "title": "Knipex Cobra Mini Pocket Pliers", "url": "https://amzn.to/4mz3TLd", "category": "Scanners & Specialty", "isAffiliate": true },
+    { "title": "Electrical Disconnect Pliers (2pc Set)", "url": "https://r.amzlink.to/?btn_url=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0F1N8MPBK%3Ftag%3D15941-Gearheadbryan-20%26linkCode%3Dogi%26th%3D1%26psc%3D1&btn_ref=org-433bb393e1b8b503", "category": "Scanners & Specialty", "isAffiliate": true },
+    { "title": "OLIGHT Oclip 2 Pro Rechargeable Clip-On Light", "url": "https://amzn.to/4hUvtAC", "category": "Lights & Shop", "isAffiliate": true },
+    { "title": "Magnetic Rechargeable Tool Box Lights", "url": "https://amzn.to/4zLUaql", "category": "Lights & Shop", "isAffiliate": true },
+    { "title": "Olsa Tools 2pc Silicone Magnetic Tool Holders", "url": "https://amzn.to/4cogKMC", "category": "Lights & Shop", "isAffiliate": true },
+    { "title": "Car Hydraulic Wheel Dolly Set of 4", "url": "https://amzn.to/480xwhT", "category": "Lights & Shop", "isAffiliate": true },
+    { "title": "WOLFBOX MF60 Cordless Compressed Air Duster", "url": "https://amzn.to/4hBnTfE", "category": "Lights & Shop", "isAffiliate": true },
+    { "title": "WD-40 Precision Pen 3-Pack", "url": "https://amzn.to/4yXFR2e", "category": "Lights & Shop", "isAffiliate": true },
+    { "title": "Milwaukee FASTBACK 6-in-1 Folding Utility Knife", "url": "https://amzn.to/48x7yUc", "category": "Lights & Shop", "isAffiliate": true }
+  ]
+}
